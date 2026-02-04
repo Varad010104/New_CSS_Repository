@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Module6_Layout</title>
+    <style>
+        .header {
+            position: sticky;
+            top: 0;
+            background: black;
+            color: white;
+            padding: 10px;
+        }
+
+        
+        .box {
+            /* If we not use diplay they Act like "Block Element" */
+            /* display: inline; It not takes the width and hight*/
+            display: inline-block;
+            /* display: inline-block they act as inlne but take Width and Hight */
+            width: 120px;
+            height: 60px;
+            background: lightblue;
+            margin: 10px;
+            text-align: center;
+            
+        }
+
+/* Before converting the Position:absolute 
+    The parent position: relative.
+*/
+        .card {
+            position: relative;
+            width: 200px;
+            color: black;
+            height: 120px;
+            background: white;
+            margin: 20px 0;
+            border:1px solid black;
+        }
+/* Position Relative to itself. */
+/* Absolute reative to it's parent. */
+        .badge {
+            position: absolute;
+            top: 5px;
+            right: 5px;
+            background: red;
+            color: white;
+            
+        }
+
+
+        .layer1 {
+            position: absolute;
+            top: 260px;
+            left: 20px;
+            width: 100px;
+            height: 100px;
+            background: blue;
+            z-index: 1;
+        }
+
+        .layer2 {
+            position: absolute;
+            top: 290px;
+            left: 50px;
+            width: 100px;
+            height: 100px;
+            background: green;
+            z-index: 2;
+        }
+        .big_block {
+            height: 800px;
+            background-color: red;
+        }
+
+        
+    </style>
+</head>
+
+<body>
+
+    <div class="header">Sticky Header</div>
+
+    <div class="box">One</div>
+    <div class="box">Two</div>
+
+    <div class="card">
+        Card
+        <div class="badge">NEW</div>
+    </div>
+
+    <div class="layer1"></div>
+    <div class="layer2"></div>
+
+    <div class="big_block"></div>
+
+</body>
+
+</html>
